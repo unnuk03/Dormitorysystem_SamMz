@@ -1,0 +1,17 @@
+/app/applet/backend/src/Dormitory.Infrastructure/obj/Debug/net10.0/Dormitory.Infrastructure.csproj.AssemblyReference.cache
+/app/applet/backend/src/Dormitory.Infrastructure/obj/Debug/net10.0/Dormitory.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/app/applet/backend/src/Dormitory.Infrastructure/obj/Debug/net10.0/Dormitory.Infrastructure.AssemblyInfoInputs.cache
+/app/applet/backend/src/Dormitory.Infrastructure/obj/Debug/net10.0/Dormitory.Infrastructure.AssemblyInfo.cs
+/app/applet/backend/src/Dormitory.Infrastructure/obj/Debug/net10.0/Dormitory.Infrastructure.csproj.CoreCompileInputs.cache
+/app/applet/backend/src/Dormitory.Infrastructure/bin/Debug/net10.0/Dormitory.Infrastructure.deps.json
+/app/applet/backend/src/Dormitory.Infrastructure/bin/Debug/net10.0/Dormitory.Infrastructure.dll
+/app/applet/backend/src/Dormitory.Infrastructure/bin/Debug/net10.0/Dormitory.Infrastructure.pdb
+/app/applet/backend/src/Dormitory.Infrastructure/bin/Debug/net10.0/Dormitory.Application.dll
+/app/applet/backend/src/Dormitory.Infrastructure/bin/Debug/net10.0/Dormitory.Domain.dll
+/app/applet/backend/src/Dormitory.Infrastructure/bin/Debug/net10.0/Dormitory.Application.pdb
+/app/applet/backend/src/Dormitory.Infrastructure/bin/Debug/net10.0/Dormitory.Domain.pdb
+/app/applet/backend/src/Dormitory.Infrastructure/obj/Debug/net10.0/Dormitor.D9376312.Up2Date
+/app/applet/backend/src/Dormitory.Infrastructure/obj/Debug/net10.0/Dormitory.Infrastructure.dll
+/app/applet/backend/src/Dormitory.Infrastructure/obj/Debug/net10.0/refint/Dormitory.Infrastructure.dll
+/app/applet/backend/src/Dormitory.Infrastructure/obj/Debug/net10.0/Dormitory.Infrastructure.pdb
+/app/applet/backend/src/Dormitory.Infrastructure/obj/Debug/net10.0/ref/Dormitory.Infrastructure.dll
